@@ -17,6 +17,7 @@
 
 Game |  Status | Screenshots/Videos | Date/Build | Comments/Issue 
 ---- | ------- | ------------------ | ---------- | --------------
+[Crash Bandicoot (E)](https://psxdatacenter.com/games/P/C/SCES-00344.html) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | ![Screenshot](https://i.imgur.com/KKtIFz8.png) | 28/02/2018-[Build](https://github.com/JaCzekanski/Avocado/commit/54e6bea0eb7fd2c88583368810d1cdf148b739ac) | Shading issues (note: Crash series requires proper Timer2 implementation)
 [Disney's Hercules (U)](https://psxdatacenter.com/games/U/D/SLUS-01029.html) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | ![Screenshot](https://i.imgur.com/lNhW8RZ.png) | 28/02/2018-[Build](https://github.com/JaCzekanski/Avocado/commit/54e6bea0eb7fd2c88583368810d1cdf148b739ac) | Minor graphical issues
 [Doom (U)](https://psxdatacenter.com/games/U/D/SLUS-00077.html) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | ![Graphical issues](https://i.imgur.com/xuF1Cr1.png) | 28/02/2018-[Build](https://github.com/JaCzekanski/Avocado/commit/54e6bea0eb7fd2c88583368810d1cdf148b739ac) | Graphical issues
 [Grand Theft Auto 2 (U)](https://psxdatacenter.com/games/U/G/SLUS-00789.html) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | ![Screenshot](https://i.imgur.com/v0Ckipr.png) | 28/02/2018-[Build](https://github.com/JaCzekanski/Avocado/commit/54e6bea0eb7fd2c88583368810d1cdf148b739ac) | Crashes before menu when loaded using BIOS, fast booting using UniROM works fine.
