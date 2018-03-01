@@ -1,0 +1,16 @@
+![#1589F0](https://placehold.it/15/1589F0/000000?text=+) = Perfect (no issues at all)  
+![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) = Playable (runs well, minor glitches, able to be completed)   
+![#ebf442](https://placehold.it/15/ebf442/000000?text=+) = Starts (gets in game, but with major glitches)   
+![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) = Menus (gets to main menu, but fails to get in game)  
+![#ff0000](https://placehold.it/15/ff0000/000000?text=+) = Broken (fails to get to main menu)  
+![#000000](https://placehold.it/15/000000/000000?text=+) = Unknown (yet to be tested)
+
+## Games lists
+* [redump](http://redump.org/discs/system/psx/)
+* [Playstation DataCenter](https://psxdatacenter.com/sitenews.html) 
+
+## Compatibility list
+
+Game |  Status | Screenshots/Videos | Date/Build | Comments/Issue 
+---- | ------- | ------------------ | ---------- | --------------
+[Grand Theft Auto 2](https://psxdatacenter.com/games/U/G/SLUS-00789.html) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 28/02/2018-[Build](https://github.com/JaCzekanski/Avocado/commit/54e6bea0eb7fd2c88583368810d1cdf148b739ac) | Crashes before menu when loaded using BIOS, fast booting using UniROM works fine.
