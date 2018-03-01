@@ -18,3 +18,4 @@
 Game |  Status | Screenshots/Videos | Date/Build | Comments/Issue 
 ---- | ------- | ------------------ | ---------- | --------------
 [Grand Theft Auto 2 (U)](https://psxdatacenter.com/games/U/G/SLUS-00789.html) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 28/02/2018-[Build](https://github.com/JaCzekanski/Avocado/commit/54e6bea0eb7fd2c88583368810d1cdf148b739ac) | Crashes before menu when loaded using BIOS, fast booting using UniROM works fine.
+[Tekken (U)](https://psxdatacenter.com/games/U/T/SLUS-00006.html) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | ![Image](https://i.imgur.com/lekhCfK.png) | 28/02/2018-[Build](https://github.com/JaCzekanski/Avocado/commit/54e6bea0eb7fd2c88583368810d1cdf148b739ac) | Graphical issues (bad background color, glitches on textures)
