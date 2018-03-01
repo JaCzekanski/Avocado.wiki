@@ -5,9 +5,9 @@
 ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) = Broken (fails to get to main menu)  
 ![#000000](https://placehold.it/15/000000/000000?text=+) = Unknown (yet to be tested)
 
-(U) - USA, NTSC (SCUS-xxxxx)
-(E) - Europe, PAL (SCES-xxxxx)
-(J) - Japan, NTSC (SLPS-xxxxx)
+* (U) - USA, NTSC (SCUS-xxxxx)
+* (E) - Europe, PAL (SCES-xxxxx)
+* (J) - Japan, NTSC (SLPS-xxxxx)
 
 ## Games lists
 * [redump](http://redump.org/discs/system/psx/)
